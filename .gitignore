@@ -1,0 +1,40 @@
+# Secrets and local env
+.env
+.env.local
+
+# Assessment data (evaluators mount their own ./data)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Test / tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local artefacts
+*.log
+data/index/
+
+# Zip extraction leftovers (if re-extracted)
+__MACOSX/
+TASK_md/
+veltrix_assessment/
+TASK.pdf
